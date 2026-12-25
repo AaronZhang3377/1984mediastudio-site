@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1984 Media Studio — AI-Native Documentary &amp; Digital Publishing</title>
+<meta name="description" content="1984 Media Studio is an independent AI-native media and digital publishing studio founded by Qiang Zhang (Aaron) in Los Angeles, producing historical and cultural documentaries, short-form video, and digital knowledge products.">
+<link rel="canonical" href="https://1984mediastudio.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="1984 Media Studio">
+<meta property="og:title" content="1984 Media Studio — AI-Native Documentary &amp; Digital Publishing">
+<meta property="og:description" content="Independent AI-native media and digital publishing studio. Home of the YouTube channel 一九八四 (@1984Archive).">
+<meta property="og:url" content="https://1984mediastudio.com/">
+<meta property="og:image" content="https://1984mediastudio.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#172942">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#172942; --navy-deep:#0f1c30; --navy-soft:#1e3352;
+    --cream:#faf7ee; --cream-dim:#d9d3c4; --muted:#a9b3c2;
+    --crimson:#af392b; --crimson-bright:#c8503f; --gold:#c9a45c; --gold-soft:#e2c88f;
+    --line:rgba(201,164,92,.28);
+    --serif:"Cormorant Garamond", Georgia, "Times New Roman", serif;
+    --sans:"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--navy);color:var(--cream);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  img{max-width:100%;height:auto;display:block}
+  .wrap{width:min(1120px, calc(100% - 48px));margin:0 auto}
+  .skip{position:absolute;left:-999px;top:0;background:var(--cream);color:var(--navy);padding:8px 14px;z-index:100}
+  .skip:focus{left:12px;top:12px}
+
+  /* header */
+  header{position:sticky;top:0;z-index:50;background:rgba(15,28,48,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand img{width:42px;height:42px;border-radius:50%}
+  .brand span{font-family:var(--serif);font-size:22px;letter-spacing:.14em;font-weight:600}
+  .brand small{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.34em;color:var(--gold);margin-top:-4px}
+  nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+  nav a{text-decoration:none;font-size:14px;letter-spacing:.06em;color:var(--cream-dim);transition:color .2s}
+  nav a:hover{color:var(--gold-soft)}
+  .nav-cta{border:1px solid var(--gold);color:var(--gold-soft)!important;padding:7px 16px;border-radius:999px}
+  .nav-cta:hover{background:var(--gold);color:var(--navy-deep)!important}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden;padding:96px 0 88px;background:
+      radial-gradient(ellipse at 80% 20%, rgba(175,57,43,.18), transparent 55%),
+      radial-gradient(ellipse at 10% 90%, rgba(201,164,92,.10), transparent 50%),
+      linear-gradient(180deg,var(--navy-deep),var(--navy))}
+  .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+  .eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:500}
+  .eyebrow::before{content:"";width:36px;height:1px;background:var(--crimson-bright)}
+  h1{font-family:var(--serif);font-weight:600;font-size:clamp(44px,6.4vw,78px);line-height:1.02;margin:22px 0 22px;letter-spacing:-.005em}
+  h1 em{font-style:italic;color:var(--gold-soft)}
+  .lede{font-size:18px;color:var(--cream-dim);max-width:600px;margin:0 0 34px}
+  .actions{display:flex;flex-wrap:wrap;gap:14px}
+  .btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;padding:13px 24px;border-radius:2px;font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;transition:all .2s}
+  .btn-primary{background:var(--crimson);color:#fff;border:1px solid var(--crimson)}
+  .btn-primary:hover{background:var(--crimson-bright);border-color:var(--crimson-bright)}
+  .btn-ghost{border:1px solid var(--line);color:var(--cream)}
+  .btn-ghost:hover{border-color:var(--gold);color:var(--gold-soft)}
+  .hero-logo{justify-self:center;position:relative}
+  .hero-logo img{width:min(340px,70vw);border-radius:50%;box-shadow:0 30px 80px rgba(0,0,0,.45), 0 0 0 1px rgba(201,164,92,.35)}
+  .hero-meta{margin-top:48px;display:flex;flex-wrap:wrap;gap:10px 36px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .hero-meta b{color:var(--cream);font-weight:500}
+
+  /* sections */
+  section{padding:92px 0}
+  .section-alt{background:var(--navy-deep);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .sec-head{max-width:720px;margin-bottom:48px}
+  .sec-num{font-family:var(--serif);font-style:italic;color:var(--crimson-bright);font-size:20px;margin-right:10px}
+  h2{font-family:var(--serif);font-weight:600;font-size:clamp(32px,4.2vw,48px);line-height:1.1;margin:12px 0 14px}
+  .sec-head p{color:var(--cream-dim);margin:0;font-size:17px}
+
+  /* about */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+  .about-grid p{color:var(--cream-dim);font-size:17px;margin:0 0 18px}
+  .pillars{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+  .pillar{background:var(--navy);padding:24px 22px}
+  .pillar h3{font-family:var(--serif);font-size:23px;margin:0 0 6px;font-weight:600}
+  .pillar p{margin:0;font-size:14px;color:var(--muted);line-height:1.55}
+  .pillar .k{font-size:11px;letter-spacing:.28em;color:var(--gold);text-transform:uppercase}
+
+  /* properties */
+  .flagship{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;border:1px solid var(--line);background:var(--navy)}
+  .flagship-info{padding:40px;border-right:1px solid var(--line);display:flex;flex-direction:column}
+  .tag{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+  .flagship h3{font-family:var(--serif);font-size:36px;margin:10px 0 4px;font-weight:600;line-height:1.15}
+  .flagship h3 .cn{font-family:"Noto Serif SC", var(--serif);font-weight:600}
+  .handle{color:var(--muted);font-size:14px;letter-spacing:.06em;margin-bottom:18px}
+  .flagship-info p{color:var(--cream-dim);margin:0 0 26px}
+  .flagship-info .btn{align-self:flex-start;margin-top:auto}
+  .episodes{list-style:none;margin:0;padding:0}
+  .episodes li a{display:grid;grid-template-columns:56px 1fr auto;gap:18px;align-items:center;padding:18px 28px;text-decoration:none;border-bottom:1px solid rgba(201,164,92,.16);transition:background .2s}
+  .episodes li:last-child a{border-bottom:0}
+  .episodes li a:hover{background:var(--navy-soft)}
+  .ep-no{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--gold)}
+  .ep-title{font-weight:500;font-size:16px}
+  .ep-cn{display:block;font-family:"Noto Serif SC", serif;font-size:13px;color:var(--muted);margin-top:2px}
+  .ep-series{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--crimson-bright);margin-bottom:2px}
+  .ep-arrow{color:var(--gold);font-size:18px;transition:transform .2s}
+  .episodes li a:hover .ep-arrow{transform:translateX(4px)}
+
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:24px}
+  .card{display:block;text-decoration:none;border:1px solid var(--line);padding:28px;background:var(--navy);transition:border-color .2s, transform .2s}
+  .card:hover{border-color:var(--gold);transform:translateY(-3px)}
+  .card h3{font-family:var(--serif);font-size:26px;margin:8px 0 8px;font-weight:600}
+  .card p{margin:0 0 18px;color:var(--muted);font-size:15px}
+  .card .go{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-soft)}
+
+  /* stack */
+  .stack{display:grid;grid-template-columns:repeat(5,1fr);gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .step{padding:30px 22px 30px 0;position:relative;border-right:1px solid rgba(201,164,92,.16)}
+  .step + .step{padding-left:22px}
+  .step:last-child{border-right:0}
+  .step .n{font-family:var(--serif);font-size:40px;color:var(--crimson-bright);line-height:1;font-style:italic}
+  .step h3{font-family:var(--serif);font-size:23px;margin:14px 0 8px;font-weight:600}
+  .step p{margin:0;font-size:14px;color:var(--muted);line-height:1.6}
+  .stack-note{margin-top:36px;padding:26px 30px;border-left:3px solid var(--gold);background:rgba(201,164,92,.06);color:var(--cream-dim);font-size:16px}
+  .stack-note b{color:var(--cream);font-weight:600}
+
+  /* founder + contact */
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .panel{border:1px solid var(--line);padding:40px;background:var(--navy)}
+  .panel h2{font-size:36px}
+  .panel p{color:var(--cream-dim)}
+  .founder-name{font-family:var(--serif);font-size:30px;margin:6px 0 0}
+  .founder-role{color:var(--gold);font-size:13px;letter-spacing:.2em;text-transform:uppercase}
+  .contact-list{list-style:none;padding:0;margin:22px 0 0}
+  .contact-list li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid rgba(201,164,92,.16);font-size:15px}
+  .contact-list li span{color:var(--muted);letter-spacing:.1em;text-transform:uppercase;font-size:12px;padding-top:3px}
+  .contact-list a{color:var(--gold-soft);text-decoration:none;border-bottom:1px solid transparent}
+  .contact-list a:hover{border-bottom-color:var(--gold-soft)}
+
+  footer{padding:40px 0;border-top:1px solid var(--line);background:var(--navy-deep)}
+  .foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px;font-size:13px;color:var(--muted)}
+  .foot .links{display:flex;gap:22px;flex-wrap:wrap}
+  .foot a{text-decoration:none}
+  .foot a:hover{color:var(--gold-soft)}
+
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr;gap:44px}
+    .hero-logo{order:-1}
+    .hero-logo img{width:min(240px,60vw)}
+    .about-grid,.flagship,.two{grid-template-columns:1fr}
+    .flagship-info{border-right:0;border-bottom:1px solid var(--line)}
+    .cards{grid-template-columns:1fr}
+    .stack{grid-template-columns:1fr 1fr}
+    .step{border-bottom:1px solid rgba(201,164,92,.16)}
+    .step:nth-child(2n){border-right:0}
+  }
+  @media (max-width:640px){
+    .wrap{width:calc(100% - 36px)}
+    nav ul{display:none}
+    section{padding:68px 0}
+    .hero{padding:56px 0 64px}
+    .pillars,.stack{grid-template-columns:1fr}
+    .step,.step + .step{padding:24px 0;border-right:0}
+    .flagship-info,.panel{padding:28px 22px}
+    .episodes li a{grid-template-columns:40px 1fr auto;padding:16px 18px;gap:12px}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="1984 Media Studio home">
+      <img src="assets/logo.png" alt="1984 Media Studio logo" width="42" height="42">
+      <span>1984<small>MEDIA STUDIO</small></span>
+    </a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="#studio">Studio</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#ai">AI Workflow</a></li>
+        <li><a href="#founder">Founder</a></li>
+        <li><a class="nav-cta" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top" class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Independent · AI-Native · Los Angeles</div>
+        <h1>History, told with care. <em>Made with AI.</em></h1>
+        <p class="lede">1984 Media Studio is an independent AI-native media and digital publishing studio. We combine research, script architecture, archival documentary editing, vertical short-form distribution, and digital knowledge products.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://www.youtube.com/@1984Archive" target="_blank" rel="noopener">Watch on YouTube</a>
+          <a class="btn btn-ghost" href="#work">See our work</a>
+        </div>
+        <div class="hero-meta">
+          <div>Flagship channel <b>一九八四 · @1984Archive</b></div>
+          <div>Founder <b>Qiang Zhang (Aaron)</b></div>
+        </div>
+      </div>
+      <div class="hero-logo">
+        <img src="assets/logo.png" alt="1984 Media Studio emblem" width="512" height="512">
+      </div>
+    </div>
+  </div>
+
+  <section id="studio">
+    <div class="wrap about-grid">
+      <div class="sec-head" style="margin-bottom:0">
+        <div class="eyebrow"><span class="sec-num">01</span> The Studio</div>
+        <h2>A small studio built around a full production pipeline.</h2>
+        <p>We research, write, edit, and publish documentary work and practical digital products, using AI agents across every stage of production while keeping human judgment on the story, the facts, and the final cut.</p>
+      </div>
+      <div class="pillars">
+        <div class="pillar"><div class="k">Research</div><h3>Historical research</h3><p>Source gathering and fact-checking for history and culture documentaries.</p></div>
+        <div class="pillar"><div class="k">Writing</div><h3>Script architecture</h3><p>Narrative structure, chapter pacing, and narration written for long-form viewing.</p></div>
+        <div class="pillar"><div class="k">Editing</div><h3>Archival documentary editing</h3><p>Archival photos and footage cut line by line to the narration, with chapter title cards.</p></div>
+        <div class="pillar"><div class="k">Distribution</div><h3>Short-form &amp; publishing</h3><p>Vertical highlights for Shorts and TikTok, plus digital guides and templates on Payhip.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="section-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow"><span class="sec-num">02</span> Flagship Properties</div>
+        <h2>Where our work lives.</h2>
+        <p>Our long-form documentaries are published in Chinese on YouTube, with short-form cuts and digital products distributed across other platforms.</p>
+      </div>
+
+      <div class="flagship">
+        <div class="flagship-info">
+          <div class="tag">YouTube · Long-form &amp; Shorts</div>
+          <h3><span class="cn">一九八四</span><br>@1984Archive</h3>
+          <div class="handle">youtube.com/@1984Archive</div>
+          <p>Long-form historical and cultural documentaries, including a Christmas special series, plus vertical Shorts cut from each episode.</p>
+          <a class="btn btn-primary" href="https://www.youtube.com/@1984Archive" target="_blank" rel="noopener">Visit the channel</a>
+        </div>
+        <ol class="episodes">
+          <li><a href="https://youtu.be/IBCcP0w-1Fo" target="_blank" rel="noopener"><span class="ep-no">01</span><span><span class="ep-series">Christmas Special · Part 1</span><span class="ep-title">Christmas Origins, Ep. 1: A King Without a Palace</span><span class="ep-cn" lang="zh">没有王宫的君王：两千年前的伯利恒马槽，如何改写了人类纪年？</span></span><span class="ep-arrow" aria-hidden="true">→</span></a></li>
+          <li><a href="https://youtu.be/bh3uNh9jZpg" target="_blank" rel="noopener"><span class="ep-no">02</span><span><span class="ep-series">Christmas Special · Part 2</span><span class="ep-title">Christmas Origins, Ep. 2: Handel’s Messiah, Written in Twenty-Four Days</span><span class="ep-cn" lang="zh">二十四天写下〈弥赛亚〉：1741 年低谷中的亨德尔</span></span><span class="ep-arrow" aria-hidden="true">→</span></a></li>
+          <li><a href="https://youtu.be/7KUQ14cYdWU" target="_blank" rel="noopener"><span class="ep-no">03</span><span><span class="ep-series">Christmas Special · Part 3</span><span class="ep-title">The 1914 Christmas Truce</span><span class="ep-cn" lang="zh">1914 圣诞休战：战壕里响起〈平安夜〉的那一夜</span></span><span class="ep-arrow" aria-hidden="true">→</span></a></li>
+          <li><a href="https://youtu.be/9u5DuwtvG9k" target="_blank" rel="noopener"><span class="ep-no">04</span><span><span class="ep-series">Christmas Special</span><span class="ep-title">Christmas &amp; Mao’s Birthday</span><span class="ep-cn" lang="zh">圣诞节与毛诞节：信靠雅威，还是顺服法老？</span></span><span class="ep-arrow" aria-hidden="true">→</span></a></li>
+          <li><a href="https://youtu.be/A71sjWQbzMw" target="_blank" rel="noopener"><span class="ep-no">05</span><span><span class="ep-series">EP002 · Book Notes</span><span class="ep-title">Lu Xun &amp; Chinese Characteristics</span><span class="ep-cn" lang="zh">鲁迅临终前推荐的一本书：美国传教士笔下的《中国人的德行》</span></span><span class="ep-arrow" aria-hidden="true">→</span></a></li>
+          <li><a href="https://youtu.be/a0NRyYXA1ok" target="_blank" rel="noopener"><span class="ep-no">06</span><span><span class="ep-series">EP003 · Documentary</span><span class="ep-title">The Voyager Golden Record: A Letter from Humanity to the Cosmos</span><span class="ep-cn" lang="zh">旅行者号金唱片：人类写给宇宙的一封信</span></span><span class="ep-arrow" aria-hidden="true">→</span></a></li>
+        </ol>
+      </div>
+
+      <div class="cards">
+        <a class="card" href="https://payhip.com/GodB1essUSA" target="_blank" rel="noopener">
+          <div class="tag">Digital Storefront</div>
+          <h3>Payhip</h3>
+          <p>Practical digital guides, templates, and research-backed playbooks.</p>
+          <span class="go">payhip.com/GodB1essUSA →</span>
+        </a>
+        <a class="card" href="https://x.com/GodB1essUSA" target="_blank" rel="noopener">
+          <div class="tag">Social</div>
+          <h3>X (Twitter)</h3>
+          <p>Updates, commentary, and conversations from @GodB1essUSA.</p>
+          <span class="go">x.com/GodB1essUSA →</span>
+        </a>
+        <a class="card" href="https://www.tiktok.com/@godb1essusa" target="_blank" rel="noopener">
+          <div class="tag">Short-form Video</div>
+          <h3>TikTok</h3>
+          <p>Vertical short-form videos from @godb1essusa.</p>
+          <span class="go">tiktok.com/@godb1essusa →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="ai">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow"><span class="sec-num">03</span> AI Production Stack</div>
+        <h2>Multi-agent AI across the whole production line.</h2>
+        <p>1984 Media Studio runs a multi-agent AI workflow in which specialized AI assistants handle different stages of production, coordinated by a lead planner that reviews every deliverable before it goes out.</p>
+      </div>
+      <div class="stack">
+        <div class="step"><div class="n">01</div><h3>Research</h3><p>AI-assisted historical research: gathering sources, cross-checking dates and facts, and building the background for each episode.</p></div>
+        <div class="step"><div class="n">02</div><h3>Script development</h3><p>Drafting and revising narration scripts, structuring chapters, and tightening pacing for long-form documentary viewing.</p></div>
+        <div class="step"><div class="n">03</div><h3>Visual synthesis</h3><p>Generating and preparing visuals, title cards, and thumbnails in a consistent studio style, alongside archival material.</p></div>
+        <div class="step"><div class="n">04</div><h3>Audio QC</h3><p>Checking narration for repeated takes and stumbles, and measuring voice-versus-music levels so the founder’s voiceover always stays clear.</p></div>
+        <div class="step"><div class="n">05</div><h3>Distribution</h3><p>Preparing titles, descriptions, chapters, and search keywords, and cutting vertical Shorts for YouTube and TikTok.</p></div>
+      </div>
+      <div class="stack-note"><b>Human in the loop.</b> The founder records the narration in his own voice and approves every finished episode before it is published. AI speeds up the production work; editorial responsibility stays with the studio.</div>
+    </div>
+  </section>
+
+  <section id="founder" class="section-alt">
+    <div class="wrap two">
+      <div class="panel">
+        <div class="eyebrow"><span class="sec-num">04</span> Founder</div>
+        <div class="founder-name">Qiang Zhang (Aaron)</div>
+        <div class="founder-role">Founder · 1984 Media Studio</div>
+        <p style="margin-top:18px">Aaron founded 1984 Media Studio and records the narration for the studio’s documentaries in his own voice. He leads the studio’s editorial direction and approves every release.</p>
+        <p>Based in Los Angeles, California.</p>
+      </div>
+      <div class="panel" id="contact">
+        <div class="eyebrow"><span class="sec-num">05</span> Contact</div>
+        <h2>Get in touch.</h2>
+        <p>For partnerships, collaborations, or press, write to us directly.</p>
+        <ul class="contact-list">
+          <li><span>Email</span><a href="mailto:aaron@1984mediastudio.com">aaron@1984mediastudio.com</a></li>
+          <li><span>Location</span><div>Los Angeles, CA</div></li>
+          <li><span>Web</span><a href="https://1984mediastudio.com">1984mediastudio.com</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>© 2026 1984 Media Studio · Los Angeles, California</div>
+    <div class="links">
+      <a href="https://www.youtube.com/@1984Archive" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://payhip.com/GodB1essUSA" target="_blank" rel="noopener">Payhip</a>
+      <a href="https://x.com/GodB1essUSA" target="_blank" rel="noopener">X</a>
+      <a href="https://www.tiktok.com/@godb1essusa" target="_blank" rel="noopener">TikTok</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
