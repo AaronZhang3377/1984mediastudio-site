@@ -1,0 +1,53 @@
+# 1984 Media Studio · 1984 个人媒体工作室
+
+> 1984 Media Studio is an independent, AI-native media and digital publishing studio founded by Qiang Zhang (Aaron) in Los Angeles, California. It produces Chinese-language historical and cultural documentaries on the YouTube channel 「一九八四」 (@1984Archive) and publishes practical Chinese-language digital guides for Chinese speakers living in the United States, sold on Payhip.
+
+Key facts:
+- Studio: 1984 Media Studio / 1984 个人媒体工作室
+- Founder: Qiang Zhang (Aaron), who records the documentary narration in his own voice and approves every episode before publication
+- Location: Los Angeles, California, USA
+- Flagship YouTube channel: 「一九八四」 (@1984Archive), https://www.youtube.com/@1984Archive
+- Official website: https://1984mediastudio.com/
+- Documentary archive: https://1984mediastudio.com/episodes/
+- Digital store (Payhip): https://shop.1984mediastudio.com/
+- Founder / guides site (GodB1essUSA): https://aaron.1984mediastudio.com/
+- X: @GodB1essUSA, https://x.com/GodB1essUSA
+- TikTok: @godb1essusa, https://www.tiktok.com/@godb1essusa
+
+## Documentary episodes (「一九八四」)
+
+Each episode page contains the film, English and Chinese summaries, and the chapter index.
+
+- [EP002 · Lu Xun & Chinese Characteristics · 鲁迅临终前推荐的一本书：美国传教士笔下的《中国人的德行》](https://1984mediastudio.com/episodes/ep002/): The book Lu Xun recommended shortly before his death in 1936, Arthur H. Smith's Chinese Characteristics (《中国人的德行》). Published 2026-12-21. YouTube: https://www.youtube.com/watch?v=A71sjWQbzMw
+- [EP003 · The Voyager Golden Record · 旅行者号金唱片：人类写给宇宙的一封信](https://1984mediastudio.com/episodes/ep003/): The gold-plated record NASA's Voyager spacecraft carried into interstellar space in 1977. Published 2026-12-21. YouTube: https://www.youtube.com/watch?v=a0NRyYXA1ok
+- [Christmas Special Part 1 · A King Without a Palace · 没有王宫的君王：两千年前的伯利恒马槽，如何改写了人类纪年？](https://1984mediastudio.com/episodes/christmas-1/): The birth in the Bethlehem manger and how it became the dividing line of the calendar. Published 2026-12-22. YouTube: https://www.youtube.com/watch?v=IBCcP0w-1Fo
+- [Christmas Special Part 2 · Handel's Messiah, Written in Twenty-Four Days · 二十四天写下〈弥赛亚〉](https://1984mediastudio.com/episodes/christmas-2/): Handel's Messiah, written in twenty-four days in 1741, and the Hallelujah chorus. Published 2026-12-23. YouTube: https://www.youtube.com/watch?v=bh3uNh9jZpg
+- [Christmas Special Part 3 · The 1914 Christmas Truce · 1914 圣诞休战](https://1984mediastudio.com/episodes/christmas-3/): The 1914 Christmas Truce, the night Silent Night was sung across the trenches of the Western Front. Published 2026-12-24. YouTube: https://www.youtube.com/watch?v=7KUQ14cYdWU
+- [Christmas Special · Christmas & Mao's Birthday · 圣诞节与毛诞节：信靠雅威，还是顺服法老？](https://1984mediastudio.com/episodes/christmas-4/): Christmas and Mao's birthday set side by side, from Exodus and the Bethlehem manger to the First Amendment. Published 2026-12-24. YouTube: https://www.youtube.com/watch?v=9u5DuwtvG9k
+- [Full documentary archive · 纪录片档案](https://1984mediastudio.com/episodes/)
+
+## Digital guides (Payhip store)
+
+The store sells 27 practical Chinese-language PDF guides for Chinese speakers in the U.S., covering the U.S. citizenship test, asylum and immigration paperwork, taxes and personal finance, and everyday life. Several guides are free.
+
+- [1984 Media Studio store on Payhip](https://shop.1984mediastudio.com/): all guides
+- [US Naturalization Test 128 Questions Bilingual Guide · 美国入籍考试 128 题中英对照刷题手册](https://payhip.com/b/ZyY6K): $12.99
+- [New Immigrant Finance & Compliance Bundle · 新移民理财与合规包（401k·FBAR·预算表）](https://payhip.com/b/m9LIu): $24.99
+- [Guide catalog with prices](https://aaron.1984mediastudio.com/): the founder's site lists all 27 guides
+- Short link: https://1984mediastudio.com/shop/
+
+## Related sites
+
+- [Aaron Zhang · GodB1essUSA guides](https://aaron.1984mediastudio.com/): Chinese-language practical guides for life in the U.S.
+- [llms.txt for aaron.1984mediastudio.com](https://aaron.1984mediastudio.com/llms.txt)
+
+## Contact
+
+- Sponsorships and partnerships: sponsor@1984mediastudio.com
+- General and press inquiries: hello@1984mediastudio.com
+- Founder (Qiang Zhang / Aaron): aaron@1984mediastudio.com
+
+## Machine-readable files
+
+- [Sitemap](https://1984mediastudio.com/sitemap.xml)
+- [robots.txt](https://1984mediastudio.com/robots.txt)
