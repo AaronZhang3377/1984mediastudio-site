@@ -105,13 +105,13 @@
   .stack-note{margin-top:36px;padding:26px 30px;border-left:3px solid var(--gold);background:rgba(201,164,92,.06);color:var(--cream-dim);font-size:16px}
   .stack-note b{color:var(--cream);font-weight:600}
 
-  /* founder + contact */
+  /* studio + contact */
   .two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
   .panel{border:1px solid var(--line);padding:40px;background:var(--navy)}
   .panel h2{font-size:36px}
   .panel p{color:var(--cream-dim)}
-  .founder-name{font-family:var(--serif);font-size:30px;margin:6px 0 0}
-  .founder-role{color:var(--gold);font-size:13px;letter-spacing:.2em;text-transform:uppercase}
+  .studio-name{font-family:var(--serif);font-size:30px;margin:6px 0 0}
+  .studio-role{color:var(--gold);font-size:13px;letter-spacing:.2em;text-transform:uppercase}
   .contact-list{list-style:none;padding:0;margin:22px 0 0}
   .contact-list li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid rgba(201,164,92,.16);font-size:15px}
   .contact-list li span{color:var(--muted);letter-spacing:.1em;text-transform:uppercase;font-size:12px;padding-top:3px}
@@ -195,7 +195,7 @@ button.btn{cursor:pointer;font-family:var(--sans)}
 .hp{position:absolute;left:-9999px;opacity:0;height:0;overflow:hidden}
 
 /* contact matrix */
-.matrix{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.matrix{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
 .mbox{border:1px solid var(--line);background:var(--navy);padding:30px 28px}
 .mbox h3{font-family:var(--serif);font-size:25px;margin:8px 0 8px;font-weight:600}
 .mbox p{color:var(--muted);font-size:15px;margin:0 0 16px}

@@ -1,16 +1,15 @@
 # 1984 Media Studio · 1984 个人媒体工作室
 
-> 1984 Media Studio is an independent, AI-native media and digital publishing studio founded by Qiang Zhang (Aaron) in Los Angeles, California. It produces Chinese-language historical and cultural documentaries on the YouTube channel 「一九八四」 (@1984Archive) and publishes practical Chinese-language digital guides for Chinese speakers living in the United States, sold on Payhip.
+> 1984 Media Studio is an independent, AI-native media and digital publishing studio. It produces Chinese-language historical and cultural documentaries on the YouTube channel 「一九八四」 (@1984Archive) and publishes practical Chinese-language digital guides for Chinese speakers living in the United States, sold on Payhip.
 
 Key facts:
 - Studio: 1984 Media Studio / 1984 个人媒体工作室
-- Founder: Qiang Zhang (Aaron), who records the documentary narration in his own voice and approves every episode before publication
-- Location: Los Angeles, California, USA
+- Narration: every documentary is narrated in the studio’s own voice, and every episode is approved before publication
 - Flagship YouTube channel: 「一九八四」 (@1984Archive), https://www.youtube.com/@1984Archive
 - Official website: https://1984mediastudio.com/
 - Documentary archive: https://1984mediastudio.com/episodes/
 - Digital store (Payhip): https://shop.1984mediastudio.com/
-- Founder / guides site (GodB1essUSA): https://aaron.1984mediastudio.com/
+- Guides site (GodB1essUSA): https://aaron.1984mediastudio.com/
 - X: @GodB1essUSA, https://x.com/GodB1essUSA
 - TikTok: @godb1essusa, https://www.tiktok.com/@godb1essusa
 
@@ -33,19 +32,18 @@ The store sells 27 practical Chinese-language PDF guides for Chinese speakers in
 - [1984 Media Studio store on Payhip](https://shop.1984mediastudio.com/): all guides
 - [US Naturalization Test 128 Questions Bilingual Guide · 美国入籍考试 128 题中英对照刷题手册](https://payhip.com/b/ZyY6K): $12.99
 - [New Immigrant Finance & Compliance Bundle · 新移民理财与合规包（401k·FBAR·预算表）](https://payhip.com/b/m9LIu): $24.99
-- [Guide catalog with prices](https://aaron.1984mediastudio.com/): the founder's site lists all 27 guides
+- [Guide catalog with prices](https://aaron.1984mediastudio.com/): the guides site lists all 27 guides
 - Short link: https://1984mediastudio.com/shop/
 
 ## Related sites
 
-- [Aaron Zhang · GodB1essUSA guides](https://aaron.1984mediastudio.com/): Chinese-language practical guides for life in the U.S.
+- [GodB1essUSA · 1984 实用指南](https://aaron.1984mediastudio.com/): Chinese-language practical guides for life in the U.S.
 - [llms.txt for aaron.1984mediastudio.com](https://aaron.1984mediastudio.com/llms.txt)
 
 ## Contact
 
 - Sponsorships and partnerships: sponsor@1984mediastudio.com
 - General and press inquiries: hello@1984mediastudio.com
-- Founder (Qiang Zhang / Aaron): aaron@1984mediastudio.com
 
 ## Machine-readable files
 
