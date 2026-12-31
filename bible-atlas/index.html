@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>圣经之境 · Bible Atlas</title><meta name="description" content="在圣经的地图和故事中漫游。双语经文、年度读经计划与沉浸式图景。"><link rel="stylesheet" href="style.css"><link rel="icon" type="image/svg+xml" href="favicon.svg"></head><body>
+<div id="app">
+<main id="viewport" aria-label="圣经故事沉浸式图景" tabindex="0">
+ <div id="world"><div id="terrain"></div><div id="hotspots"></div><div id="blurFace" hidden></div></div>
+ <div class="shade"></div>
+ <div id="noScene" hidden><span class="eyebrow">SCRIPTURE ATLAS</span><h2 id="noTitle"></h2><p>此地暂未制作沉浸式复原图。你可以查看真实卫星地图，阅读对应经文。</p><button id="noRead" class="cream">阅读经文</button></div>
+</main>
+<header class="top"><div class="wordmark"><span>圣经之境</span><span class="brand-en">BIBLE ATLAS</span></div>
+<button class="card topcard" id="choose"><span class="topicon">▤</span><span class="two"><strong id="currentTitle">但以理书 6</strong><small id="sceneTitle">狮子坑里的但以理</small></span><span class="chev">⌄</span></button>
+<button class="card topcard" id="planBtn"><span class="ring" id="ring"></span><span class="two"><strong id="todayTitle">一年读经计划</strong><small id="todaySub">从创世记开始 · 365天</small></span><span class="chev">⌄</span></button></header>
+<div id="hint" class="control hint">拖动环视 · 双指或滚轮缩放</div><nav class="sceneZoom" aria-label="图景缩放"><button id="scenePlus" aria-label="放大图景">+</button><button id="sceneMinus" aria-label="缩小图景">−</button></nav>
+<button id="mini" aria-label="打开卫星地图" title="打开卫星地图"><div id="miniPin"></div><b id="miniLabel">巴比伦</b><span class="miniTag">卫星地图</span></button>
+<nav class="steps"><button id="prev">‹ <span id="prevText">但以理书 5</span></button><button id="next"><span id="nextText">但以理书 7</span> ›</button></nav>
+<nav class="side" aria-label="操作"><button id="readBtn" title="阅读经文" aria-label="阅读经文">☰</button><button id="mapBtn" title="卫星地图" aria-label="卫星地图">⌖</button><button id="quizBtn" title="圣经小测验" aria-label="圣经小测验">?</button><button id="faceBtn" title="但以理图景面部遮蔽" aria-label="但以理图景面部遮蔽">♙</button><button id="soundBtn" title="经文朗读" aria-label="经文朗读">◖))</button><button id="playBtn" title="自动漫游" aria-label="自动漫游">▶</button><button id="resetBtn" title="重置视角" aria-label="重置视角">↺</button></nav>
+<footer><button id="aboutBtn">关于 / 来源</button><span id="credit">AI 想象性复原 · 并非真实历史影像</span><span>© 1984 Media Studio</span></footer>
+<div id="toast" role="status"></div>
+<div id="overlay" hidden></div><aside id="drawer" hidden role="dialog" aria-modal="true" aria-labelledby="panelTitle"><header><div><span class="eyebrow" id="panelEyebrow">BIBLE ATLAS</span><h2 id="panelTitle"></h2></div><button id="close" class="icon" aria-label="关闭">×</button></header><div id="drawerBody"></div></aside>
+<section id="mapModal" hidden role="dialog" aria-modal="true" aria-labelledby="mapTitle"><div class="mapTop"><div><span class="eyebrow">GEOGRAPHY OF SCRIPTURE</span><h2 id="mapTitle">走进圣经的世界</h2><p>79 个地点 · NASA 卫星底图 · 点击地点查看经文 · 数字标记可放大区域</p></div><button id="mapClose" class="icon" aria-label="关闭地图">×</button></div>
+<div class="mapLayout"><div id="mapView"><div id="mapWorld"><img src="assets/satellite.jpg" draggable="false" alt="NASA 地中海至中东卫星底图"></div><div id="mapPins"></div><div class="mapZoom"><button id="mapPlus" aria-label="放大地图">+</button><button id="mapMinus" aria-label="缩小地图">−</button><button id="mapReset" aria-label="重置地图">⌂</button></div><div class="mapAttr">地理数据：<a href="https://www.openbible.info/geo/" target="_blank" rel="noopener">OpenBible.info</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> | <a href="https://nasa-gibs.github.io/gibs-api-docs/" target="_blank" rel="noopener">NASA GIBS</a> Blue Marble（裁切缩放）</div></div><div class="mapList"><input id="placeSearch" placeholder="搜索地名，例如 耶路撒冷" aria-label="搜索地名"><div id="mapSelection" hidden><strong></strong><button id="zoomMapSelection" hidden>放大此区域</button><button id="clearMapSelection">显示全部</button></div><div id="placesList"></div></div></div></section>
+</div><script src="app.js"></script></body></html>
